@@ -1,45 +1,45 @@
 {
-  "generated": "2026-10-04T06:44:13.669Z",
+  "generated": "2026-12-04T19:32:31.581Z",
   "releases": [
     {
       "version": "1.1.2.1",
       "file": "tetrachords_1_1_2_1.bin",
-      "size": 779916,
-      "sha256": "b96f2b8220da5b05513d07c0ecc0ae289126e2241cfc088c5c05d0be888b4594",
-      "url": "firmware/81f26735/tetrachords_1_1_2_1.bin"
+      "size": 780116,
+      "sha256": "ac0f318c89caa25fa09726f3106e88b3299a7b15a82b297f2466c89178c57f76",
+      "url": "firmware/58fbb48e/tetrachords_1_1_2_1.bin"
     }
   ],
   "packages": [
     {
-      "id": "81f26735",
+      "id": "58fbb48e",
       "version": "1.1.2.1",
-      "date": "2026-10-04",
-      "built_at": "2026-10-04T06:16:50Z",
+      "date": "2026-12-04",
+      "built_at": "2026-12-04T12:55:16Z",
       "release_type": "Beta",
       "identity": {
         "schema": "firmware-staging-manifest-1",
-        "source_commit": "81f2673",
-        "source_commit_full": "81f267358439e3c906946908d0a123b316347da6",
-        "expected_fw_build_id": "0x081F2673",
-        "hello_caps": "0x0007958D"
+        "source_commit": "58fbb48",
+        "source_commit_full": "58fbb48ef386e7a2c00f098ebc53622f595e0fcc",
+        "expected_fw_build_id": "0x058FBB48",
+        "hello_caps": "0x003F958D"
       },
       "firmware": {
         "file": "tetrachords_1_1_2_1.bin",
-        "url": "firmware/81f26735/tetrachords_1_1_2_1.bin",
-        "size": 779916,
-        "sha256": "b96f2b8220da5b05513d07c0ecc0ae289126e2241cfc088c5c05d0be888b4594"
+        "url": "firmware/58fbb48e/tetrachords_1_1_2_1.bin",
+        "size": 780116,
+        "sha256": "ac0f318c89caa25fa09726f3106e88b3299a7b15a82b297f2466c89178c57f76"
       },
       "sector7": {
         "file": "tc_firmware_b_2.dat",
-        "url": "firmware/81f26735/tc_firmware_b_2.dat",
+        "url": "firmware/58fbb48e/tc_firmware_b_2.dat",
         "size": 67441,
-        "sha256": "70d67cb9751caedae27312e3f1948f6683e295f661664d3cf512d5eacb82ea22"
+        "sha256": "dd8fd16315801afa44b8024c1920e58f171204b930310f2b51dfe51761e133da"
       },
       "zip": {
-        "file": "tetrachords-beta-sd-card-81f26735.zip",
-        "url": "firmware/81f26735/tetrachords-beta-sd-card-81f26735.zip",
-        "size": 529468,
-        "sha256": "5d3d2efcf928ae3f528cce9e58f36ff812f74764c87fa71b2cae7740ce47d827"
+        "file": "tetrachords-beta-sd-card-58fbb48e.zip",
+        "url": "firmware/58fbb48e/tetrachords-beta-sd-card-58fbb48e.zip",
+        "size": 548853,
+        "sha256": "4d33f1a49cd20b4803d4a9b6b057a206bb655286fd8af4b00e3e5e9825137ced"
       }
     }
   ]
