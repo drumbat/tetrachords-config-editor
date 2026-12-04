@@ -466,6 +466,9 @@ body {
   border: 1px solid var(--w-ink); border-radius: 0;
   padding: 6px 7px 6px 11px;
 }
+/* Private-beta badge (owner 2026-12-05): pink so people can tell they are on the
+   private GitHub Pages copy. Set only when the build has TC_EDITOR_BADGE. */
+.tc-beta.tc-beta-private { color: #111111; background: #FF4FA3; border-color: #FF4FA3; }
 .tc-topbar-spacer { flex: 1; }
 
 /* Top-bar action buttons: label at wide widths, icon at narrow (see the 880px
@@ -16136,7 +16139,7 @@ window.TC_SCHEMA = {"sections":[{"id":"channels","title":"MIDI CHANNELS","fields
       ce('div', { className: 'tc-brand' },
         ce('img', { src: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNTEuNSAxNTAuNCI+PGRlZnM+PC9kZWZzPjxnIGlkPSJMYXllcl8yIiBkYXRhLW5hbWU9IkxheWVyIDIiPjxnIGlkPSJMT0dPIj48Y2lyY2xlIGNsYXNzPSJjbHMtMSIgY3g9IjkwLjUiIGN5PSI4LjQiIHI9IjgiPjwvY2lyY2xlPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTY2LjE3LDEzNWwtLjA2LS4wOUMzNi42MSwxMzAuMjcsMTQsMTA1LjcyLDE0LDc0LjljMC0zMS40NCwyMS43NS01NC41Miw1MS02MC4yYTQuODcsNC44NywwLDAsMSwxLS4yNywzLjg0LDMuODQsMCwwLDEsLjU0LS4yNXYwQTcuNCw3LjQsMCwwLDAsNjMuNSwwYTcuMzIsNy4zMiwwLDAsMC0yLjU3LjQ3LDIuOTEsMi45MSwwLDAsMC0uNTcuMDZBNzYsNzYsMCwwLDAsMCw3NC45YzAsMzcuMSwyNCw2Ny43Miw1OC44Myw3NC4zNmwuNDEsMGE1LDUsMCwwLDEsMS4zOC4yLDEuNTQsMS41NCwwLDAsMSwuMywwbDEsLjA4aC4xNWE1LjgzLDUuODMsMCwwLDEsMS4yMS4xM2guMTVhNi43LDYuNywwLDAsMSwuOTIuMDhsMCwwYTcuOSw3LjksMCwwLDAsMS4xLjA5QTcuNCw3LjQsMCwwLDAsNjYuMTcsMTM1WiI+PC9wYXRoPjxjaXJjbGUgY2xhc3M9ImNscy0xIiBjeD0iMTM0LjUiIGN5PSIzOC40IiByPSI4Ij48L2NpcmNsZT48Y2lyY2xlIGNsYXNzPSJjbHMtMSIgY3g9IjExNS41IiBjeT0iMTguNCIgcj0iOCI+PC9jaXJjbGU+PGNpcmNsZSBjbGFzcz0iY2xzLTEiIGN4PSIxNDMuNSIgY3k9IjYyLjQiIHI9IjgiPjwvY2lyY2xlPjxjaXJjbGUgY2xhc3M9ImNscy0xIiBjeD0iMTQzLjUiIGN5PSI4Ny40IiByPSI4Ij48L2NpcmNsZT48Y2lyY2xlIGNsYXNzPSJjbHMtMSIgY3g9IjEzMy41IiBjeT0iMTExLjQiIHI9IjgiPjwvY2lyY2xlPjxjaXJjbGUgY2xhc3M9ImNscy0xIiBjeD0iMTE0LjUiIGN5PSIxMzEuNCIgcj0iOCI+PC9jaXJjbGU+PGNpcmNsZSBjbGFzcz0iY2xzLTEiIGN4PSI4OS41IiBjeT0iMTQyLjQiIHI9IjgiPjwvY2lyY2xlPjwvZz48L2c+PC9zdmc+', width: 22, height: 22, alt: '' }),
         ce('div', { className: 'tc-title' }, 'TETRACHORDS', ce('small', null, 'SD-CONFIG EDITOR')),
-        ce('span', { className: 'tc-beta', title: 'Beta - under active testing' }, window.TC_EDITOR_BADGE || 'BETA')
+        ce('span', { className: window.TC_EDITOR_BADGE ? 'tc-beta tc-beta-private' : 'tc-beta', title: 'Beta - under active testing' }, window.TC_EDITOR_BADGE || 'BETA')
       ),
       ce('div', { className: 'tc-topbar-spacer' }),
       // No Web MIDI (props.noDevice, owner spec 2026-09-29): no connection status and
